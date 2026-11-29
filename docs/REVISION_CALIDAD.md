@@ -22,7 +22,7 @@ Lectura completa de cada archivo de `src/main`; búsquedas con `grep` y `awk` (a
 Estado: **Corregido** (con el cambio hecho), **Parcial**, **Se mantiene** (decisión justificada) o **Pendiente** (ya planificado en otra tarea).
 
 ### Código
-| # | Hallazgo | Dónde (commit revisado) | Prio. | Estado |
+| # | Hallazgo | Dónde | Prio. | Estado |
 |---|---|---|---|---|
 | 1 | Todo error al interpretar una línea que no fuera número o fecha se informaba como «Estado de turno no permitido» (el `catch (IllegalArgumentException)` también atrapaba la secuencia menor a 1 y la combinación incoherente de estado y ventanilla) y no se encadenaba la causa | `RepositorioArchivo.interpretarLinea`, líneas 112-113 y 117 | Media | **Corregido**: la lectura se separó en `leerSecuencia`, `leerFecha`, `leerEstado` y la restauración informa su propio mensaje, con la causa encadenada. 3 pruebas nuevas; 2 de ellas fallan con el código anterior |
 | 2 | Ventanillas como `String` («V01»): la validación está repartida | `Ventanillas.existe`, `GestorTurnos.validarVentanilla`, `Turno.restaurar` | Media | **Se mantiene**: un `enum` cambia la API pública que usan la interfaz y casi todas las pruebas; el riesgo no compensa a pocos días de la entrega. |
@@ -73,6 +73,9 @@ Estado: **Corregido** (con el cambio hecho), **Parcial**, **Se mantiene** (decis
 - `T0001` se acepta como `T001` (se interpreta como número); no contradice la ERS y evita rechazar una entrada razonable.
 - Un archivo con una línea en blanco de más se considera dañado: estricto, pero a favor de no sobrescribir datos.
 - `RepositorioEnMemoria` hecho a mano en lugar de Mockito, y Swing en lugar de JavaFX: cambios justificados respecto al entorno de ADA-08.
+
+## Límites de esta revisión
+Revisión manual hecha por una sola persona, sin análisis estático automático y sin medición de cobertura. Las pruebas de la interfaz fueron comprobaciones puntuales en pantalla virtual, no pruebas automáticas versionadas. Las líneas indicadas corresponden al commit revisado. La ejecución con `mvn test` queda registrada en `docs/evidencia/registro-integracion.md`.
 
 ## Anexo: comandos usados
 ```

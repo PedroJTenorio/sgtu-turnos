@@ -21,5 +21,8 @@ Fecha: 2026-11-24 · Medido por: Fabrizzio
 ## Verificación de mutación del límite
 Se modificó temporalmente `LIMITE_MILISEGUNDOS` de `2000` a `0` y la prueba falló con `AssertionFailedError` en la validación de límite, confirmando que las aserciones detectan correctamente un incumplimiento. Posteriormente se restauró a `2000` y se ejecutó la suite completa (`107` pruebas, `0` fallos).
 
+## Nota sobre el equipo
+Este es el mismo portátil con el que se hizo el recorrido manual (`recorrido-manual.md`), pero allí se usó Windows 11 y aquí Ubuntu 24.04. Si la demostración se hace en Windows 11, repetir las tres corridas de `RendimientoTest` allí.
+
 ## Conclusión
 RNF-P01 se cumple ampliamente en este equipo: con 200 turnos almacenados en archivo real, todas las operaciones evaluadas respondieron en 1 ms o menos (los valores reportados como `0 ms` corresponden a tiempos inferiores a 1 ms debido al truncamiento entero de `Duration.toMillis()`), muy por debajo del límite máximo de 2000 ms por operación.

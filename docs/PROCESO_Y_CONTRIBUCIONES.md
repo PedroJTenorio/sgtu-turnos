@@ -4,7 +4,7 @@ ADA-09 · Equipo 5. Datos al 28 de noviembre del 2026, sobre `desarrollo` (110 p
 
 ## 1. Flujo de trabajo (ADA-08) aplicado al SGTU
 1. Tarea en ClickUp (responsable, revisor, fechas, criterio, requisitos ERS) antes de empezar.
-   2. Rama `features/<Nombre>` desde `desarrollo`. Por lo general, se trata que el nombre de la rama de una explicación de su propósito.
+2. Rama `features/<Nombre>` desde `desarrollo`; el nombre de la rama explica su propósito.
 3. Commits `CU-<clave> [In Progress] texto`.
 4. IA solo con pregunta concreta y fragmentos; se anota tarea, aporte y verificación.
 5. `mvn test` (y reporte Surefire cuando el PR lo pide) antes del PR.
@@ -42,9 +42,8 @@ Orden de revisión: Pedro revisa a Francois, Francois a Fabrizzio, Fabrizzio a D
 | T-16.5 | Correcciones de la revisión de calidad | Pedro | Diego | código, pruebas y documentos                                          |
 | T-17   | Manual de usuario | Fabrizzio | Francois | `MANUAL_USUARIO.md`                                                   |
 | T-18   | README final | Pedro | Diego | `README.md`                                                           |
-| T-19   | Registro de IA y contribuciones | Diego | Fabrizzio | `PROCESO_Y_CONTRIBUCION.md`                                           |
+| T-19   | Registro de IA y contribuciones | Diego | Fabrizzio | `PROCESO_Y_CONTRIBUCIONES.md`                                          |
 | T-20   | PR a `main` y etiqueta v1.0 | Pedro | Diego | GitHub                                                                |
-| T-21   | Ensayo de defensa | Todos | Todos | —                                                                     |
 
 ### Resumen por integrante
 
@@ -55,9 +54,8 @@ Orden de revisión: Pedro revisa a Francois, Francois a Fabrizzio, Fabrizzio a D
 | Diego | Tablero de ClickUp; `IRepositorioTurnos`, `PersistenciaException`, `RepositorioEnMemoria`; `RepositorioArchivo` y su prueba; `ServicioTurnos`, `ResultadoOperacion`, `ServicioTurnosTest`; documento de `PROCESO_Y_CONTRIBUCIONES` | 4  | 3 | 6 |
 | Fabrizzio | Boceto en Figma; estudio de `VentanaPrincipal` y `Main`; interfaz Swing (`VentanaPrincipal`, `Main`); `RendimientoTest` y `rendimiento.md`; `MANUAL_USUARIO.md`                                                                    | 6  | 3 | 3 |
 
-Los PR son los 15 cerrados en GitHub (0 abiertos). «Revisados» cuenta los PR que cada integrante aprobó e integró (el merge lo hizo el revisor asignado).
-
 ### Pull requests integrados en `desarrollo`
+
 | PR | Autor | Tarea | Integró (revisor) |
 |---|---|---|---|
 | #1 | Pedro | T-4 dominio base | Diego |
@@ -75,11 +73,9 @@ Los PR son los 15 cerrados en GitHub (0 abiertos). «Revisados» cuenta los PR q
 | #13 | Pedro | T-16.5 correcciones de calidad | Diego |
 | #14 | Fabrizzio | T-17 manual de usuario | Francois |
 | #15 | Pedro | T-18 README final | Diego |
-
-* Falta el último PR para la inclusión de este documento o algún otro para corregir defectos y ajustar detalles.
+| #16 | Diego | T-19 registro de IA y contribuciones | Fabrizzio |
 
 ## 4. Uso de IA y validación
-Responsabilidad: el equipo es responsable del código y de los documentos; la IA propone y cada integrante verifica.
 
 | Tarea | Integrante | (Herramienta) Aporte de IA                                                                                                                                     | Verificación realizada                                                                                                                                                                                 | Resultado |
 |-------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
@@ -109,37 +105,38 @@ Responsabilidad: el equipo es responsable del código y de los documentos; la IA
 * El < es para denotar que el tiempo de preparación pudo ser menor. No se registró oficialmente
 
 ### 5.2 Tareas terminadas a tiempo
-| Tarea | Responsable | Vence | Cerrada | Resultado |
-|---|---|---|---|---|
-| T-1 | Pedro | 17/11 | 17/11 | A tiempo |
-| T-2 | Diego | 17/11 | 18/11 | Tarde (1 día) |
-| T-3 | Todos | 18/11 | 18/11 | A tiempo |
-| T-4 | Pedro | 18/11 | 18/11 | A tiempo |
-| T-5 | Fabrizzio | 18/11 | 18/11 | A tiempo |
-| T-6 | Diego | 18/11 | 18/11 | A tiempo |
-| T-7 | Francois | 19/11 | 19/11 | A tiempo |
-| T-8 | Diego | 19/11 | 19/11 | A tiempo |
-| T-9 | Fabrizzio | 20/11 | 20/11 | A tiempo |
-| T-10 | Diego | 20/11 | 20/11 | A tiempo |
-| T-11 | Fabrizzio | 23/11 | 23/11 | A tiempo |
-| T-12 | Pedro | 23/11 | 23/11 | A tiempo |
-| T-13 | Fabrizzio | 24/11 | 24/11 | A tiempo |
-| T-14 | Francois | 24/11 | 24/11 | A tiempo |
-| T-15 | Francois | 25/11 | 25/11 | A tiempo |
-| T-16 | Pedro | 25/11 | 26/11 | Tarde (1 día) |
-| T-16.5 | Pedro | 26/11 | 26/11 | A tiempo |
-| T-17 | Fabrizzio | 26/11 | 27/11 | Tarde (1 día) |
-| T-18 | Pedro | 26/11 | 27/11 | Tarde (1 día) |
-| **Total** | | | | **15 de 19 (78.9 %)** |
+| Tarea | Responsable | Vence | Cerrada | Resultado            |
+|---|---|---|---|----------------------|
+| T-1 | Pedro | 17/11 | 17/11 | A tiempo             |
+| T-2 | Diego | 17/11 | 18/11 | Tarde (1 día)        |
+| T-3 | Todos | 18/11 | 18/11 | A tiempo             |
+| T-4 | Pedro | 18/11 | 18/11 | A tiempo             |
+| T-5 | Fabrizzio | 18/11 | 18/11 | A tiempo             |
+| T-6 | Diego | 18/11 | 18/11 | A tiempo             |
+| T-7 | Francois | 19/11 | 19/11 | A tiempo             |
+| T-8 | Diego | 19/11 | 19/11 | A tiempo             |
+| T-9 | Fabrizzio | 20/11 | 20/11 | A tiempo             |
+| T-10 | Diego | 20/11 | 20/11 | A tiempo             |
+| T-11 | Fabrizzio | 23/11 | 23/11 | A tiempo             |
+| T-12 | Pedro | 23/11 | 23/11 | A tiempo             |
+| T-13 | Fabrizzio | 24/11 | 24/11 | A tiempo             |
+| T-14 | Francois | 24/11 | 24/11 | A tiempo             |
+| T-15 | Francois | 25/11 | 25/11 | A tiempo             |
+| T-16 | Pedro | 25/11 | 26/11 | Tarde (1 día)        |
+| T-16.5 | Pedro | 26/11 | 26/11 | A tiempo             |
+| T-17 | Fabrizzio | 26/11 | 27/11 | Tarde (1 día)        |
+| T-18 | Pedro | 26/11 | 27/11 | Tarde (1 día)        |
+| T-19 | Diego | 28/11 | 28/11 | A tiempo             |
+| **Total** | | | | **16 de 20 (80.0 %)** |
 
 
 ### 5.3 Tareas sin responsable o criterios
-| Concepto | Cantidad | Detalle |
-|---|---|---|
-| Tareas T-1 a T-21 y T-16.5 sin responsable | 0 | Las 22 tienen responsable |
-| Tareas sin revisor | 0 | Las 22 tienen el campo «Revisor» |
-| Tareas sin criterio escrito | 1 | T-16.5 se creó después de la revisión de calidad y no tiene descripción |
-| Tareas abiertas sin responsable | 3 | Entregable 1, Entregable 5 y Defensa (de trazabilidad, no de trabajo) |
+| Concepto                                   | Cantidad | Detalle                                                                 |
+|--------------------------------------------|----------|-------------------------------------------------------------------------|
+| Tareas T-1 a T-20 y T-16.5 sin responsable | 0        | Las 21 tienen responsable                                               |
+| Tareas sin revisor                         | 0        | Las 21 tienen el campo «Revisor»                                        |
+| Tareas sin criterio escrito                | 1        | T-16.5 se creó después de la revisión de calidad y no tiene descripción |
+| Tareas abiertas sin responsable            | 2        | Entregable 1 y Entregable 5                                             |
 
 
 ### 5.4 Frecuencia de pruebas
@@ -156,12 +153,13 @@ Responsabilidad: el equipo es responsable del código y de los documentos; la IA
 | 26/11 | Revisión de calidad (T-16) | Pedro → Diego | 107 | OK |
 | 26/11 | Correcciones de calidad | Pedro → Diego | 110 | OK |
 | 27/11 | Manual de usuario (T-17) | Fabrizzio → Francois | 110 | OK |
-| 27/11 | README final (T-18) | Pedro → Francois | 110 | OK |
+| 27/11 | README final (T-18) | Pedro → Diego | 110 | OK |
+| 28/11 | Registro de IA y contribuciones (T-19) | Diego → Fabrizzio | 110 | OK |
 
 ### 5.5 Fallos detectados antes de integrar
 | Fuente | Cantidad | Nota                                                                                                                              |
 |---|---|-----------------------------------------------------------------------------------------------------------------------------------|
-| Comentarios en los 15 PR cerrados (GitHub) | 20 comentarios | Correción en T-3                                                                                                                  |
+| Comentarios en los 15 PR cerrados antes de este (GitHub) | 20 comentarios | Correcciones menores en T-3                                                                                                                  |
 | Tareas con etiqueta «defecto» (ClickUp) | 0 | Las únicas etiquetas son «semana 1» y «semana 2»                                                                                  |
 | Hallazgos de `REVISION_CALIDAD.md` | 31 | Se cuentan aparte: son hallazgos de la revisión final, no fallos de un PR. 26 corregidos, 1 parcial, 3 se mantienen y 1 pendiente |
 
@@ -174,18 +172,19 @@ Responsabilidad: el equipo es responsable del código y de los documentos; la IA
 ### 5.7 Uso de IA
 | Integrante | Usos | Aceptado | Ajustado | Descartado |
 |---|---|---|---|---|
-| Pedro | 1 (T-4) | 1 | 0 | 0 |
+| Pedro | 2 (T-4, T-18) | 1 | 1 | 0 |
 | Francois | 1 (T-7) | 1 | 0 | 0 |
 | Diego | 3 (T-6, T-8, T-10) | 1 | 2 | 0 |
-| Fabrizzio | 1 (T-5) | 0 | 1 | 0 |
-| **Total** | **6** | **3** | **3** | **0** |
+| Fabrizzio | 3 (T-5, T-11, T-13) | 1 | 2 | 0 |
+| **Total** | **9** | **4** | **5** | **0** |
 
-Para T-10 falta describir la verificación. Fuente: tabla de la sección 4.
+Fuente: tabla de la sección 4.
 
 ## 6. Incidentes y cambios respecto al plan
 - La interfaz se hizo en Swing y no en JavaFX como se tenía pensado originalmente.
 - Tareas fuera del plazo establecido: Generalmente en la última semana, varias tareas (registradas en ClickUp) fueron aplazadas y esto retrasó el trabajo del equipo.
 - Formato de PR no seguido: Algunos pull requests en el repositorio no cuentan con la nomenclatura adecuada "CU-<NUMERO_TAREA> DESCRIPCION", lo que entorpece la trazabilidad de los cambios a la rama default.
+- Correcciones de la revisión de calidad: la actividad pide reportar las oportunidades de refactorización sin implementarlas. El equipo aplicó las correcciones en la tarea T-16.5, sin cambiar reglas de negocio y con 3 pruebas nuevas (110 en total). `REVISION_CALIDAD.md` conserva cada hallazgo con su estado (26 corregidos, 1 parcial, 3 se mantienen y 1 pendiente).
 - Correcciones intermedias: La tarea T-16.5 supone un commit no contemplado para ajustar la T-16. Esto pudo haber sido evitado con una retroalimentación adecuada del PR o una previsión de posibles cambios.
 
 ## 7. Limitaciones
