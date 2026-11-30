@@ -37,3 +37,10 @@ Tras las correcciones de calidad (`docs/REVISION_CALIDAD.md`) el total es de **1
 | RNF-R02 | Dominio + servicio | GT y ST comparan el estado antes y después de un rechazo (`rechazoNoGuarda`, `cv02…`) |
 | RNF-P01 | `RendimientoTest` | RT (límite 2 s con 200 turnos); mediciones en `docs/evidencia/rendimiento.md` |
 | RC-01…RC-07 | Proyecto completo | Java 17 + Swing; una sola instancia; sin autenticación; sin refactor exigido |
+
+
+## Incumplimientos y limitaciones conocidos
+- No se conocen incumplimientos de los requisitos RF, RN, RI, RD ni RNF de la ERS.
+- La interfaz (RI-01 a RI-03, RNF-U01 a RNF-U04) se verificó con el recorrido manual (`docs/evidencia/recorrido-manual.md`), no con pruebas automáticas.
+- RNF-P01 se midió en un solo equipo (`docs/evidencia/rendimiento.md`).
+- De la revisión de calidad quedan 1 hallazgo parcial, 3 que se mantienen por decisión y 1 pendiente (`docs/REVISION_CALIDAD.md`).

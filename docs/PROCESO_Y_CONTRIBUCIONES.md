@@ -48,11 +48,13 @@ Orden de revisión: Pedro revisa a Francois, Francois a Fabrizzio, Fabrizzio a D
 ### Resumen por integrante
 
 | Integrante | Componentes                                                                                                                                                                                                                        | Commits (`CU-`) | PR propios integrados | PR revisados |
-|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|---|---|
-| Pedro | Esqueleto Maven (`pom.xml`, `.gitignore`), plantilla de PR; dominio base (`Turno`, estados, `Ventanillas`, `TurnoTest`); `registro-integracion.md`; `REVISION_CALIDAD.md` y sus correcciones; `README.md`; PR a `main`             | 10 | 6 | 3 |
-| Francois | `GestorTurnos`, `RelojManual`, `GestorTurnosTest`; `recorrido-manual.md` y capturas; `MATRIZ_CUMPLIMIENTO.md`, `PRUEBAS.md`                                                                                                        | 7  | 3 | 3 |
-| Diego | Tablero de ClickUp; `IRepositorioTurnos`, `PersistenciaException`, `RepositorioEnMemoria`; `RepositorioArchivo` y su prueba; `ServicioTurnos`, `ResultadoOperacion`, `ServicioTurnosTest`; documento de `PROCESO_Y_CONTRIBUCIONES` | 4  | 3 | 6 |
-| Fabrizzio | Boceto en Figma; estudio de `VentanaPrincipal` y `Main`; interfaz Swing (`VentanaPrincipal`, `Main`); `RendimientoTest` y `rendimiento.md`; `MANUAL_USUARIO.md`                                                                    | 6  | 3 | 3 |
+|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|-----------------------|--------------|
+| Pedro | Esqueleto Maven (`pom.xml`, `.gitignore`), plantilla de PR; dominio base (`Turno`, estados, `Ventanillas`, `TurnoTest`); `registro-integracion.md`; `REVISION_CALIDAD.md` y sus correcciones; `README.md`; PR a `main`             | 10 | 6                     | 3            |
+| Francois | `GestorTurnos`, `RelojManual`, `GestorTurnosTest`; `recorrido-manual.md` y capturas; `MATRIZ_CUMPLIMIENTO.md`, `PRUEBAS.md`                                                                                                        | 7  | 3                     | 3            |
+| Diego | Tablero de ClickUp; `IRepositorioTurnos`, `PersistenciaException`, `RepositorioEnMemoria`; `RepositorioArchivo` y su prueba; `ServicioTurnos`, `ResultadoOperacion`, `ServicioTurnosTest`; documento de `PROCESO_Y_CONTRIBUCIONES` | 4  | 4                     | 6            |
+| Fabrizzio | Boceto en Figma; estudio de `VentanaPrincipal` y `Main`; interfaz Swing (`VentanaPrincipal`, `Main`); `RendimientoTest` y `rendimiento.md`; `MANUAL_USUARIO.md`                                                                    | 6  | 3                     | 4            |
+
+Los PR #1 a #16 están cerrados en GitHub. «Revisados» cuenta los PR que cada integrante aprobó e integró (el merge lo hizo el revisor asignado).
 
 ### Pull requests integrados en `desarrollo`
 
